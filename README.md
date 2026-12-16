@@ -37,7 +37,7 @@ Total: **340,160** lines of code across **1823** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 21,747 · **Forks**: 5,220 · **Open issues**: 3,520 · **Contributors**: 239
+- **Stars**: 21,757 · **Forks**: 5,225 · **Open issues**: 3,520 · **Contributors**: 239
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **340,160** lines of code across **1823** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 9 | 30 | 7 | 6 | 0 |
-| last60d | 2026-10-16 | 1 | 20 | 53 | 12 | 12 | 80 |
-| 90d | 2026-09-16 | 2 | 27 | 70 | 21 | 12 | 139 |
-| last180d | 2026-06-18 | 3 | 65 | 98 | 36 | 18 | 755 |
-| 360d | 2025-12-20 | 7 | 165 | 118 | 117 | 23 | 2148 |
-| last720d | 2024-12-25 | 18 | 352 | 122 | 323 | 42 | 3872 |
+| 30d | 2026-11-16 | 1 | 8 | 28 | 7 | 6 | 0 |
+| last60d | 2026-10-17 | 1 | 20 | 53 | 12 | 12 | 80 |
+| 90d | 2026-09-17 | 2 | 25 | 70 | 19 | 12 | 139 |
+| last180d | 2026-06-19 | 3 | 64 | 97 | 36 | 18 | 755 |
+| 360d | 2025-12-21 | 7 | 165 | 118 | 116 | 23 | 2148 |
+| last720d | 2024-12-26 | 18 | 352 | 122 | 321 | 42 | 3871 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hummingbot lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:06:38Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:39:36Z._
