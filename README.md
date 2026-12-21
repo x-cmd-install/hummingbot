@@ -37,22 +37,22 @@ Total: **340,160** lines of code across **1823** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 21,798 · **Forks**: 5,231 · **Open issues**: 3,540 · **Contributors**: 239
+- **Stars**: 21,813 · **Forks**: 5,236 · **Open issues**: 3,540 · **Contributors**: 239
 
 ## Totals (cumulative)
 
-- **Releases**: 112 · **Merged PRs**: 3625 · **Open PRs**: 132 · **Closed issues**: 3478 · **Open issues**: 62 · **Commits**: 28234
+- **Releases**: 112 · **Merged PRs**: 3625 · **Open PRs**: 136 · **Closed issues**: 3478 · **Open issues**: 62 · **Commits**: 28234
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 3 | 35 | 5 | 25 | 0 |
-| last60d | 2026-10-21 | 1 | 19 | 62 | 12 | 31 | 77 |
-| 90d | 2026-09-21 | 2 | 24 | 76 | 18 | 32 | 129 |
-| last180d | 2026-06-23 | 3 | 64 | 106 | 35 | 38 | 577 |
-| 360d | 2025-12-25 | 7 | 164 | 128 | 113 | 43 | 2122 |
-| last720d | 2024-12-30 | 17 | 344 | 132 | 315 | 62 | 3852 |
+| 30d | 2026-11-21 | 0 | 3 | 38 | 5 | 24 | 0 |
+| last60d | 2026-10-22 | 1 | 19 | 66 | 12 | 31 | 77 |
+| 90d | 2026-09-22 | 2 | 23 | 79 | 17 | 32 | 129 |
+| last180d | 2026-06-24 | 3 | 63 | 110 | 35 | 38 | 577 |
+| 360d | 2025-12-26 | 7 | 163 | 132 | 113 | 43 | 2122 |
+| last720d | 2024-12-31 | 17 | 344 | 136 | 315 | 62 | 3845 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hummingbot lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:22:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:11Z._
